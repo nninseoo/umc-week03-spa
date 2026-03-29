@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>나의 첫 SPA</title>
+    <style>
+        /* 간단한 디자인 추가 */
+        nav { margin-bottom: 20px; border-bottom: 1px solid #ccc; padding: 10px; }
+        button { cursor: pointer; padding: 10px; font-size: 16px; }
+        #root { padding: 20px; font-family: sans-serif; }
+    </style>
+</head>
+<body>
+    <nav>
+        <button onclick="route('/')">홈으로</button>
+        <button onclick="route('/about')">소개 페이지</button>
+    </nav>
+
+    <div id="root"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
